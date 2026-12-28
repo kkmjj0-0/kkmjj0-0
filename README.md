@@ -1,20 +1,24 @@
-# Hi, I'm Minji Kim 👋
-
-**데이터 분석가와 BI 엔지니어를 꿈꾸는 김민지입니다.**
-
-[![Naver Blog](badges/naver-blog.svg)](https://blog.naver.com/milin_ji) &nbsp; [![Today I Learned](badges/today-i-learned.svg)](https://github.com/AI-Campus-1st/TIL-kkmjj)
-
-## Tech Stack
-
-| 분야 | 기술 |
-| --- | --- |
-| **Languages** | ![Python](badges/python.svg) ![SQL](badges/sql.svg) |
-| **Data Analysis** | ![pandas](badges/pandas.svg) ![Jupyter Notebook](badges/jupyter-notebook.svg) |
-| **Visualization** | ![Matplotlib](badges/matplotlib.svg) ![Plotly](badges/plotly.svg) ![Streamlit](badges/streamlit.svg) |
-| **Database** | ![PostgreSQL](badges/postgresql.svg) ![MariaDB](badges/mariadb.svg) |
-| **Web Scraping** | ![Requests](badges/requests.svg) ![Beautiful Soup](badges/beautiful-soup.svg) |
-| **AI / LLM** | ![LangChain](badges/langchain.svg) ![OpenAI](badges/openai.svg) ![RAG](badges/rag.svg) |
-| **Tools** | ![Git](badges/git.svg) ![GitHub](badges/github.svg) ![Docker](badges/docker.svg) |
+<table width="100%">
+<tr>
+<td width="44%" valign="middle">
+<h1>Hi, I'm Minji Kim 👋</h1>
+<p><strong>데이터 분석가와 BI 엔지니어를 꿈꾸는 김민지입니다.</strong></p>
+<p><a href="https://blog.naver.com/milin_ji"><img src="badges/naver-blog.svg" alt="Naver Blog"></a> &nbsp; <a href="https://github.com/AI-Campus-1st/TIL-kkmjj"><img src="badges/today-i-learned.svg" alt="Today I Learned"></a></p>
+</td>
+<td width="56%" valign="middle">
+<h3>Tech Stack</h3>
+<table>
+<tr><td><strong>Languages</strong></td><td><img src="badges/python.svg" alt="Python"> <img src="badges/sql.svg" alt="SQL"></td></tr>
+<tr><td><strong>Data Analysis</strong></td><td><img src="badges/pandas.svg" alt="pandas"> <img src="badges/jupyter-notebook.svg" alt="Jupyter Notebook"></td></tr>
+<tr><td><strong>Visualization</strong></td><td><img src="badges/matplotlib.svg" alt="Matplotlib"> <img src="badges/plotly.svg" alt="Plotly"> <img src="badges/streamlit.svg" alt="Streamlit"></td></tr>
+<tr><td><strong>Database</strong></td><td><img src="badges/postgresql.svg" alt="PostgreSQL"> <img src="badges/mariadb.svg" alt="MariaDB"></td></tr>
+<tr><td><strong>Web Scraping</strong></td><td><img src="badges/requests.svg" alt="Requests"> <img src="badges/beautiful-soup.svg" alt="Beautiful Soup"></td></tr>
+<tr><td><strong>AI / LLM</strong></td><td><img src="badges/langchain.svg" alt="LangChain"> <img src="badges/openai.svg" alt="OpenAI"> <img src="badges/rag.svg" alt="RAG"></td></tr>
+<tr><td><strong>Tools</strong></td><td><img src="badges/git.svg" alt="Git"> <img src="badges/github.svg" alt="GitHub"> <img src="badges/docker.svg" alt="Docker"></td></tr>
+</table>
+</td>
+</tr>
+</table>
 
 ## 주요 프로젝트
 
