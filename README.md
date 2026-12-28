@@ -8,7 +8,7 @@
 <td width="56%" valign="middle">
 <h3>Tech Stack</h3>
 <table>
-<tr><td><strong>Languages</strong></td><td><img src="badges/python.svg" alt="Python"> <img src="badges/sql.svg" alt="SQL"></td></tr>
+<tr><td><strong>Languages</strong></td><td width="340"><img src="badges/python.svg" alt="Python"> <img src="badges/sql.svg" alt="SQL"></td></tr>
 <tr><td><strong>Data Analysis</strong></td><td><img src="badges/pandas.svg" alt="pandas"> <img src="badges/jupyter-notebook.svg" alt="Jupyter Notebook"></td></tr>
 <tr><td><strong>Visualization</strong></td><td><img src="badges/matplotlib.svg" alt="Matplotlib"> <img src="badges/plotly.svg" alt="Plotly"> <img src="badges/streamlit.svg" alt="Streamlit"></td></tr>
 <tr><td><strong>Database</strong></td><td><img src="badges/postgresql.svg" alt="PostgreSQL"> <img src="badges/mariadb.svg" alt="MariaDB"></td></tr>
