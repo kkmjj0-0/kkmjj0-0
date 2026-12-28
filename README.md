@@ -16,14 +16,6 @@
 | **AI / LLM** | ![LangChain](badges/langchain.svg) ![OpenAI](badges/openai.svg) ![RAG](badges/rag.svg) |
 | **Tools** | ![Git](badges/git.svg) ![GitHub](badges/github.svg) ![Docker](badges/docker.svg) |
 
-## 프로젝트 바로가기
-
-<table>
-<tr><td width="50%"><a href="https://github.com/AI-Campus-1st/fresh-adventure"><strong>농산물 매입 후보 분석</strong></a><br><sub>fresh-adventure</sub></td><td width="50%"><a href="https://github.com/AI-Campus-1st/mid-marketing-insight"><strong>AI 마케팅 팩트체크</strong></a><br><sub>mid-marketing-insight</sub></td></tr>
-<tr><td width="50%"><a href="https://github.com/AI-Campus-1st/growth-lens"><strong>스마트스토어 시장 분석 기획</strong></a><br><sub>growth-lens</sub></td><td width="50%"><a href="https://github.com/AI-Campus-1st/mini-pjt-2-minji"><strong>화장품 프로모션 후보 선정</strong></a><br><sub>mini-pjt-2-minji</sub></td></tr>
-<tr><td width="50%"><a href="https://github.com/AI-Campus-1st/mini-pjt-1-minji"><strong>충남 시군별 상권 분석</strong></a><br><sub>mini-pjt-1-minji</sub></td><td width="50%"><a href="https://github.com/AI-Campus-1st/mini-pjt-3-minji"><strong>AI 반도체 산업 분석 챗봇</strong></a><br><sub>mini-pjt-3-minji</sub></td></tr>
-</table>
-
 ## 주요 프로젝트
 
 <table>
