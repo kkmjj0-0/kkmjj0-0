@@ -5,10 +5,10 @@
 <p><strong>데이터 분석가와 BI 엔지니어를 꿈꾸는 김민지입니다.</strong></p>
 <p><a href="https://blog.naver.com/milin_ji"><img src="badges/naver-blog.svg" alt="Naver Blog"></a> &nbsp; <a href="https://github.com/AI-Campus-1st/TIL-kkmjj"><img src="badges/today-i-learned.svg" alt="Today I Learned"></a></p>
 </td>
-<td width="500" valign="middle">
+<td width="600" valign="middle">
 <h3>Tech Stack</h3>
 <table>
-<tr><td width="110"><strong>Languages</strong></td><td width="235"><img height="18" src="badges/python.svg" alt="Python"> <img height="18" src="badges/sql.svg" alt="SQL"></td></tr>
+<tr><td width="110"><strong>Languages</strong></td><td width="260"><img height="18" src="badges/python.svg" alt="Python"> <img height="18" src="badges/sql.svg" alt="SQL"></td></tr>
 <tr><td><strong>Data Analysis</strong></td><td><img height="18" src="badges/pandas.svg" alt="pandas"> <img height="18" src="badges/jupyter-notebook.svg" alt="Jupyter Notebook"></td></tr>
 <tr><td><strong>Visualization</strong></td><td><img height="18" src="badges/matplotlib.svg" alt="Matplotlib"> <img height="18" src="badges/plotly.svg" alt="Plotly"> <img height="18" src="badges/streamlit.svg" alt="Streamlit"></td></tr>
 <tr><td><strong>Database</strong></td><td><img height="18" src="badges/postgresql.svg" alt="PostgreSQL"> <img height="18" src="badges/mariadb.svg" alt="MariaDB"></td></tr>
