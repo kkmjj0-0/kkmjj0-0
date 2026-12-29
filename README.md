@@ -1,6 +1,6 @@
 <table width="100%">
 <tr>
-<td width="500" valign="middle">
+<td width="50%" valign="middle">
 <h1>Hi, I'm Minji Kim 👋</h1>
 <p><strong>데이터 분석가와 BI 엔지니어를 꿈꾸는 김민지입니다.</strong></p>
 <p><a href="https://blog.naver.com/milin_ji"><img src="badges/naver-blog.svg" alt="Naver Blog"></a> &nbsp; <a href="https://github.com/AI-Campus-1st/TIL-kkmjj"><img src="badges/today-i-learned.svg" alt="Today I Learned"></a></p>
